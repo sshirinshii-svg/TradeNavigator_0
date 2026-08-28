@@ -1,0 +1,11 @@
+{
+  "name": "Remix TradeNavigator",
+  "description": "AI-Powered Global Trade Platform featuring 27 interactive screens, logistics AI, trade finance, document vault, and verified marketplace.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
